@@ -35,7 +35,8 @@ const DEFAULT_STATE = {
   settings: {
     focusMinutes: 25,
     breakMinutes: 5,
-    blocklist: DEFAULT_BLOCKLIST
+    blocklist: DEFAULT_BLOCKLIST,
+    hidePetWhenIdle: true
   },
   stats: {
     totalFocusMinutes: 0,

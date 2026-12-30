@@ -1,6 +1,7 @@
 import { getState, updateState, normalizeDomain } from "../src/state.js";
 
 const petNameInput = document.getElementById("petNameInput");
+const hideWhenIdleInput = document.getElementById("hideWhenIdleInput");
 const focusMinutesInput = document.getElementById("focusMinutesInput");
 const breakMinutesInput = document.getElementById("breakMinutesInput");
 const saveSessionBtn = document.getElementById("saveSessionBtn");
@@ -13,6 +14,7 @@ const resetStatsBtn = document.getElementById("resetStatsBtn");
 async function refresh() {
   const state = await getState();
   petNameInput.value = state.pet.name;
+  hideWhenIdleInput.checked = state.settings.hidePetWhenIdle;
   focusMinutesInput.value = state.settings.focusMinutes;
   breakMinutesInput.value = state.settings.breakMinutes;
 
@@ -43,6 +45,13 @@ async function refresh() {
 petNameInput.addEventListener("change", async () => {
   await updateState((s) => {
     s.pet.name = petNameInput.value.trim() || "Pip";
+    return s;
+  });
+});
+
+hideWhenIdleInput.addEventListener("change", async () => {
+  await updateState((s) => {
+    s.settings.hidePetWhenIdle = hideWhenIdleInput.checked;
     return s;
   });
 });

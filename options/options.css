@@ -46,6 +46,17 @@ input[type="number"] {
   box-sizing: border-box;
 }
 
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-row input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+}
+
 .hint {
   font-size: 12px;
   color: #7a6450;

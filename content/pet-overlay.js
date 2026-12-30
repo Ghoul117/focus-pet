@@ -53,8 +53,14 @@
   async function refresh() {
     currentState = await getState();
     updateBadge();
+    updateVisibility();
     syncOutfits();
     checkCatch();
+  }
+
+  function updateVisibility() {
+    const idle = currentState.timer.phase === "idle";
+    root.classList.toggle("idle-hidden", idle && currentState.settings.hidePetWhenIdle);
   }
 
   function updateBadge() {
@@ -220,6 +226,7 @@
     if (area === "local" && changes.focusPetState) {
       currentState = changes.focusPetState.newValue;
       updateBadge();
+      updateVisibility();
       syncOutfits();
       checkCatch();
     }

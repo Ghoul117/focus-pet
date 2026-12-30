@@ -9,12 +9,19 @@
   cursor: grab;
   user-select: none;
   touch-action: none;
-  transition: top 0.6s ease, left 0.6s ease, right 0.6s ease, bottom 0.6s ease, transform 0.6s ease;
+  transition: top 0.6s ease, left 0.6s ease, right 0.6s ease, bottom 0.6s ease, transform 0.6s ease,
+    opacity 0.4s ease;
 }
 
 #focus-pet-root.dragging {
   cursor: grabbing;
   transition: none;
+}
+
+#focus-pet-root.idle-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px) scale(0.9);
 }
 
 #focus-pet-root.caught {
