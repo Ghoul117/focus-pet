@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Focus Pet</title>
+<link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <span class="pet-name" id="petName">Pip</span>
+      <span class="level" id="levelLabel">Lv 1</span>
+    </header>
+
+    <div id="petStage" class="pet-stage"></div>
+
+    <div class="xp-bar">
+      <div class="xp-fill" id="xpFill"></div>
+    </div>
+    <p class="xp-label" id="xpLabel">0 / 100 XP</p>
+
+    <div class="timer">
+      <span id="phaseLabel">Idle</span>
+      <span id="timeLabel">25:00</span>
+    </div>
+
+    <div class="controls">
+      <button id="startFocusBtn">Start Focus</button>
+      <button id="startBreakBtn" class="secondary">Start Break</button>
+    </div>
+    <div class="controls">
+      <button id="pauseResumeBtn" class="secondary" disabled>Pause</button>
+      <button id="resetBtn" class="secondary" disabled>Reset</button>
+    </div>
+
+    <section class="outfits">
+      <p class="section-title">Outfits</p>
+      <div id="outfitList" class="outfit-list"></div>
+    </section>
+
+    <section class="stats">
+      <p><span id="statsSessions">0</span> sessions · <span id="statsMinutes">0</span> focus min · <span id="statsCaught">0</span> caught</p>
+    </section>
+
+    <footer>
+      <a href="#" id="openOptions">Settings &amp; blocklist</a>
+    </footer>
+  </main>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #fdf6ec;
+  color: #2b1d14;
+  margin: 0;
+}
+
+main {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  font-size: 20px;
+}
+
+section {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 14px;
+  margin: 0 0 10px;
+  color: #7a6450;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="number"] {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 6px 8px;
+  border: 1px solid #e6d9c6;
+  border-radius: 6px;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.hint {
+  font-size: 12px;
+  color: #7a6450;
+  margin-top: 0;
+}
+
+.add-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.add-row input {
+  flex: 1;
+}
+
+button {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #e8954a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+button.danger {
+  background: #e63946;
+}
+
+ul#blocklistItems {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul#blocklistItems li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid #f1e8da;
+  font-size: 13px;
+}
+
+ul#blocklistItems li button {
+  background: #efe3d2;
+  color: #2b1d14;
+  padding: 3px 8px;
+  font-size: 11px;
+}
+
+#statsSummary {
+  font-size: 13px;
+}
